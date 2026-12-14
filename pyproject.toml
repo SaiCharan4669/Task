@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crisis-sop-pipeline"
+version = "1.2.0"
+description = "Mental Wellness Crisis Response SOP Pipeline with deterministic checks, mock/Gemini providers, and human-in-the-loop review."
+requires-python = ">=3.10"
+dependencies = ["pypdf>=4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+crisis-sop = "sop_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

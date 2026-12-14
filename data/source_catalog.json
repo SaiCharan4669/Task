@@ -1,0 +1,38 @@
+{
+  "catalog_version": "1.0.0",
+  "citation_policy": "Every operational SOP claim must cite source identity, date, provision, page, paragraph, and URL. Local PDFs in data/ are working copies of the cited public documents. No real student, patient, or personal data is used.",
+  "documents": {
+    "Suicide-and-Crisis-Lifeline-Suicide-Safety.pdf": {
+      "doc_id": "Suicide-and-Crisis-Lifeline-Suicide-Safety.pdf",
+      "status": "active",
+      "jurisdiction": "US_NATIONAL_988",
+      "source_identity": "988 Suicide & Crisis Lifeline Suicide Safety Policy (2024)",
+      "publisher": "988 Suicide & Crisis Lifeline, administered by Vibrant Emotional Health under a SAMHSA grant",
+      "program": "988 Suicide & Crisis Lifeline",
+      "effective_date": "2022-12-27",
+      "revision_date": "2024-06-27",
+      "next_review_due": "2026-05-27",
+      "source_date_display": "Effective 2022-12-27; last revision 2024-06-27; next review due 2026-05-27",
+      "url": "https://988lifeline.org/wp-content/uploads/2024/09/988-Suicide-and-Crisis-Lifeline-Suicide-Safety-Policy-2024.pdf",
+      "landing_page_url": "https://988lifeline.org/professionals/best-practices/",
+      "local_path": "data/Suicide-and-Crisis-Lifeline-Suicide-Safety.pdf",
+      "pages": 4
+    },
+    "Lifeline-Suicide-Safety.pdf": {
+      "doc_id": "Lifeline-Suicide-Safety.pdf",
+      "status": "active",
+      "jurisdiction": "US_NATIONAL_988",
+      "source_identity": "Lifeline Suicide Safety Policy (2024): Supplemental Guide",
+      "publisher": "988 Suicide & Crisis Lifeline, administered by Vibrant Emotional Health under a SAMHSA grant",
+      "program": "988 Suicide & Crisis Lifeline",
+      "published_date": "2024-07",
+      "revision_date": "2025-02",
+      "reviewed_date": "2025-05",
+      "source_date_display": "Published 2024-07; updated 2025-02; reviewed 2025-05",
+      "url": "https://988lifeline.org/wp-content/uploads/2026/04/Lifeline-Suicide-Safety-Policy-2024-Supplemental-Guide.pdf",
+      "landing_page_url": "https://988lifeline.org/professionals/best-practices/",
+      "local_path": "data/Lifeline-Suicide-Safety.pdf",
+      "pages": 12
+    }
+  }
+}

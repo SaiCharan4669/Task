@@ -1,0 +1,22 @@
+{
+    "documents": [
+      "Suicide-and-Crisis-Lifeline-Suicide-Safety.pdf",
+      "Lifeline-Suicide-Safety.pdf"
+    ],
+    "expected_chapters": [
+      "CH-01_INTAKE_ACCESS",
+      "CH-02_TRIAGE_RISK",
+      "CH-03_DEESCALATION_SAFETY",
+      "CH-04_ESCALATION_REFERRAL",
+      "CH-06_GOVERNANCE_DOCUMENTATION"
+    ],
+    "min_approved_items": 4,
+    "required_citation_fields": [
+      "source_identity",
+      "source_date",
+      "provision",
+      "page",
+      "paragraph",
+      "url"
+    ]
+  }
